@@ -10,7 +10,7 @@
             "type": "debugpy",
             "request": "launch",
             "program": "${workspaceFolder}/langtrain.py",
-            "args": ["--lang", "ru", "--mode", "words", "--open", "lesson_example_fi.json"],
+            "args": ["--lang", "ru", "--mode", "words", "--open", "examples/lesson_example_fi.json"],
             "console": "integratedTerminal",
         }
     ]
