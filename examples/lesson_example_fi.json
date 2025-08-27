@@ -1,0 +1,842 @@
+{
+    "language": "fi",
+    "words": [
+        {
+            "original":"muu",
+            "translations": {
+                "ru": ["другой", "иной", "прочий"]
+            }
+        },
+        {
+            "original":"muun muassa",
+            "translations": {
+                "ru": ["в том числе", "в частности", "среди прочего"]
+            }
+        },
+        {
+            "original": "ruotsi",
+            "translations": {
+                "ru": ["шведский"]
+            }
+        },
+        {
+            "original": "kuulua",
+            "translations": {
+                "ru": ["принадлежать", "входить в состав"]
+            }
+        },
+        {
+            "original": "kuuluvat",
+            "translations": {
+                "ru": ["принадлежат"]
+            }
+        },
+        {
+            "original": "suurin",
+            "translations": {
+                "ru": ["самый большой", "наибольший"]
+            }
+        },
+        {
+            "original": "suurimmat",
+            "translations": {
+                "ru": ["самые большие", "наибольшие"]
+            }
+        },
+        {
+            "original": "suurimmista",
+            "translations": {
+                "ru": ["из самых больших", "из наибольших"]
+            }
+        },
+
+        {
+            "original": "vain",
+            "translations": {
+                "ru": ["только", "лишь"]
+            }
+        },
+        {
+            "original": "raja",
+            "translations": {
+                "ru": ["граница"]
+            }
+        },
+        {
+            "original": "rajojen",
+            "translations": {
+                "ru": ["границ"]
+            }
+        },
+        {
+            "original": "ulkopuolella",
+            "translations": {
+                "ru": ["вне", "за пределами", "вне пределов"]
+            }
+        },
+        {
+            "original": "ulkopuoli",
+            "translations": {
+                "ru": ["внешняя сторона", "наружная сторона"]
+            }
+        },
+        {
+            "original": "nimittäin",
+            "translations": {
+                "ru": ["а именно", "то есть"]
+            }
+        },
+        {
+            "original": "norja",
+            "translations": {
+                "ru": ["Норвегия"]
+            }
+        },
+        {
+            "original": "halventava",
+            "translations": {
+                "ru": ["уничижительный", "презрительный", "унизительный"]
+            }
+        },
+        {
+            "original": "halpa",
+            "translations": {
+                "ru": ["дешевый"]
+            }
+        },
+        {
+            "original": "halvin",
+            "translations": {
+                "ru": ["самый дешевый"]
+            }
+        },
+        {
+            "original": "puhutaan",
+            "translations": {
+                "ru": ["говорят"]
+            }
+        },
+        {
+            "original": "puhutut",
+            "translations": {
+                "ru": ["говоримые"]
+            }
+        },
+        {
+            "original": "ovat",
+            "translations": {
+                "ru": ["являются", "есть"]
+            }
+        },
+        {
+            "original": "saame",
+            "translations": {
+                "ru": ["лапландия"]
+            }
+        },
+        {
+            "original": "kolta",
+            "translations": {
+                "ru": ["Кольской полуостров"]
+            }
+        },
+        {
+            "original": "viro",
+            "translations": {
+                "ru": ["Эстония", "эстонский язык"]
+            }
+        },
+        {
+            "original": "varsinais karjala",
+            "translations": {
+                "ru": ["собственно карельский", "собственно карельский язык"]
+            }
+        },
+        {
+            "original": "vepsä",
+            "translations": {
+                "ru": ["вепский", "вепский язык"]
+            }
+        },
+        {
+            "original": "aunuksenkarjala",
+            "translations": {
+                "ru": ["аунусский карельский", "аунусский карельский язык"]
+            }
+        },
+        {
+            "original": "lyydi",
+            "translations": {
+                "ru": ["людиковский язык", "людиковский карельский язык"]
+            }
+        },
+        {
+            "original": "liivi",
+            "translations": {
+                "ru": ["ливвиковский", "ливвиковский язык", "ливвиковский диалект"]
+            }
+        },
+        {
+            "original": "vatja",
+            "translations": {
+                "ru": ["ватьякский", "ватьякский язык"]
+            }
+        },
+        {
+            "original": "joita kaikkia",
+            "translations": {
+                "ru": ["на всех которых"]
+            }
+        },
+        {
+            "original": "eteläpuolella",
+            "translations": {
+                "ru": ["на южной стороне"]
+            }
+        },
+        {
+            "original": "itäpuolella",
+            "translations": {
+                "ru": ["на восточной стороне"]
+            }
+        },
+        {
+            "original": "tämä",
+            "translations": {
+                "ru": ["это", "этот"]
+            }
+        },
+        {
+            "original": "nämä",
+            "translations": {
+                "ru": ["это", "эти"]
+            }
+        },
+        {
+            "original": "näistä",
+            "translations": {
+                "ru": ["из этих"]
+            }
+        },
+        {
+            "original": "itämeri",
+            "translations": {
+                "ru": ["Балтийское море"]
+            }
+        },
+        {
+            "original": "itämerensuomalaisista",
+            "translations": {
+                "ru": ["из финнов, проживающих на побережье Балтийского моря", "из балтийских финнов"]
+            }
+        },
+        {
+            "original": "suomalaiset",
+            "translations": {
+                "ru": ["финны"]
+            }
+        },
+        {
+            "original": "kielistä",
+            "translations": {
+                "ru": ["из языков"]
+            }
+        },
+        {
+            "original": "itämerensuomalaisistakielistä",
+            "translations": {
+                "ru": ["из финских языков Балтийского моря"]
+            }
+        },
+        {
+            "original": "puhutamääriltään",
+            "translations": {
+                "ru": ["по количествам говорящих"]
+            }
+        },
+        {
+            "original": "määrä",
+            "translations": {
+                "ru": ["количество"]
+            }
+        },
+        {
+            "original": "puhuja",
+            "translations": {
+                "ru": ["говорящий", "выступающий"]
+            }
+        },
+        {
+            "original": "puhujat",
+            "translations": {
+                "ru": ["говорящие", "выступающие"]
+            }
+        },
+        {
+            "original": "ohjelmoida",
+            "translations": {
+                "ru": ["программировать"]
+            }
+        },
+        {
+            "original": "ohjelma",
+            "translations": {
+                "ru": ["программа"]
+            }
+        },
+        {
+            "original": "sovellus",
+            "translations": {
+                "ru": ["приложение"]
+            }
+        },
+        {
+            "original": "liite",
+            "translations": {
+                "ru": ["дополнение"]
+            }
+        },
+        {
+            "original": "sovelluskauppa",
+            "translations": {
+                "ru": ["магазин приложений"]
+            }
+        },
+        {
+            "original": "markkina",
+            "translations": {
+                "ru": ["продажа"]
+            }
+        },
+        {
+            "original": "markkinat",
+            "translations": {
+                "ru": ["продажи"]
+            }
+        },
+        {
+            "original": "kauppatori",
+            "translations": {
+                "ru": ["торговая площадь"]
+            }
+        },
+        {
+            "original": "määrät",
+            "translations": {
+                "ru": ["количества"]
+            }
+        },
+        {
+            "original": "määrältään",
+            "translations": {
+                "ru": ["по количеству"]
+            }
+        },
+        {
+            "original": "määriltään",
+            "translations": {
+                "ru": ["по количествам"]
+            }
+        },
+        {
+            "original": "kielioppi",
+            "translations": {
+                "ru": ["грамматика"]
+            }
+        },
+        {
+            "original": "rakenne",
+            "translations": {
+                "ru": ["структура"]
+            }
+        },
+        {
+            "original": "rakenteelta",
+            "translations": {
+                "ru": ["по структуре"]
+            }
+        },
+        {
+            "original": "rakenteeltaan",
+            "translations": {
+                "ru": ["по своей структуре"]
+            }
+        },
+        {
+            "original": "niin",
+            "translations": {
+                "ru": ["так", "настолько", "да"]
+            }
+        },
+        {
+            "original": "no",
+            "translations": {
+                "ru": ["ну"]
+            }
+        },
+        {
+            "original": "no niin",
+            "translations": {
+                "ru": ["ну так"]
+            }
+        },
+        {
+            "original": "kuin",
+            "translations": {
+                "ru": ["как", "чем"]
+            }
+        },
+        {
+            "original": "niin kuin",
+            "translations": {
+                "ru": ["так же как", "как бы"]
+            }
+        },
+        {
+            "original": "kieltä",
+            "translations": {
+                "ru": ["язык"]
+            }
+        },
+        {
+            "original": "kieli",
+            "translations": {
+                "ru": ["язык"]
+            }
+        },
+        {
+            "original": "kielet",
+            "translations": {
+                "ru": ["языки"]
+            }
+        },
+        {
+            "original": "kieliä",
+            "translations": {
+                "ru": ["языки"]
+            }
+        },
+        {
+            "original": "sama",
+            "translations": {
+                "ru": ["тот же", "такой же", "похожий", "подобный"]
+            }
+        },
+        {
+            "original": "samanlainen",
+            "translations": {
+                "ru": ["одинаковый", "такой же"]
+            }
+        },
+        {
+            "original": "samanlaiset",
+            "translations": {
+                "ru": ["одинаковые", "такие же"]
+            }
+        },
+        {
+            "original": "sama se",
+            "translations": {
+                "ru": ["одно и то же", "все равно", "без разницы"]
+            }
+        },
+        {
+            "original": "se",
+            "translations": {
+                "ru": ["это"]
+            }
+        },
+        {
+            "original": "samanlaisia",
+            "translations": {
+                "ru": ["одинаковые", "такие же"]
+            }
+        },
+        {
+            "original": "samanlaista",
+            "translations": {
+                "ru": ["одинаковое", "такое же"]
+            }
+        },
+        {
+            "original": "sanastolta",
+            "translations": {
+                "ru": ["по словарному составу"]
+            }
+        },
+        {
+            "original": "sanasto",
+            "translations": {
+                "ru": ["словарный состав", "лексика","словарь"]
+            }
+        },
+        {
+            "original": "sanastoltaan",
+            "translations": {
+                "ru": ["по своему словарному составу"]
+            }
+        },
+        {
+            "original": "vara",
+            "translations": {
+                "ru": ["запасной", "резервный"]
+            }
+        },
+        {
+            "original": "varapuheenjohtaja",
+            "translations": {
+                "ru": ["заместитель председателя"]
+            }
+        },
+        {
+            "original": "johtaja",
+            "translations": {
+                "ru": ["председатель", "руководитель", "ведущий"]
+            }
+        },
+        {
+            "original": "puheenjohtaja",
+            "translations": {
+                "ru": ["председатель"]
+            }
+        },
+        {
+            "original": "johtaa",
+            "translations": {
+                "ru": ["вести к чему-то", "руководить", "возглавлять"]
+            }
+        },
+        {
+            "original": "johdin",
+            "translations": {
+                "ru": ["электрический проводник", "проводник"]
+            }
+        },
+        {
+            "original": "läheinen",
+            "translations": {
+                "ru": ["близкий", "родственный"]
+            }
+        },
+        {
+            "original": "lähellä",
+            "translations": {
+                "ru": ["рядом", "близко"]
+            }
+        },
+        {
+            "original": "läheisiä",
+            "translations": {
+                "ru": ["близкие", "родственные"]
+            }
+        },
+        {
+            "original": "sukukieliä",
+            "translations": {
+                "ru": ["родственные языки"]
+            }
+        },
+        {
+            "original": "sukukieli",
+            "translations": {
+                "ru": ["родственный язык"]
+            }
+        },
+        {
+            "original": "sukukieltä",
+            "translations": {
+                "ru": ["родственного языка"]
+            }
+        },
+        {
+            "original": "keskinäinen",
+            "translations": {
+                "ru": ["взаимный"]
+            }
+        },
+        {
+            "original": "keskinäisesti",
+            "translations": {
+                "ru": ["взаимно"]
+            }
+        },
+        {
+            "original": "ymmärrettäviä",
+            "translations": {
+                "ru": ["понятные"]
+            }
+        },
+        {
+            "original": "ymmärtää",
+            "translations": {
+                "ru": ["понимать"]
+            }
+        },
+        {
+            "original": "ymmärrättävä",
+            "translations": {
+                "ru": ["понятный"]
+            }
+        },
+        {
+            "original": "paljon",
+            "translations": {
+                "ru": ["много"]
+            }
+        },
+        {
+            "original": "vähän",
+            "translations": {
+                "ru": ["немного", "мало"]
+            }
+        },
+        {
+            "original": "vähäinen",
+            "translations": {
+                "ru": ["небольшой", "малый"]
+            }
+        },
+        {
+            "original": "vähäisen",
+            "translations": {
+                "ru": ["небольшого", "малого"]
+            }
+        },
+        {
+            "original": "suuri",
+            "translations": {
+                "ru": ["великий", "большой", "огромный"]
+            }
+        },
+        {
+            "original": "iso",
+            "translations": {
+                "ru": ["большой"]
+            }
+        },
+        {
+            "original": "pieni",
+            "translations": {
+                "ru": ["маленький", "небольшой"]
+            }
+        },
+        {
+            "original": "pika",
+            "translations": {
+                "ru": ["быстрый"]
+            }
+        },
+        {
+            "original": "ymmärrättävää",
+            "translations": {
+                "ru": ["понятное"]
+            }
+        },
+        {
+            "original": "Hän puhuu ymmärrättävää suomea",
+            "translations": {
+                "ru": ["Он говорит понятным финским языком", "Он говорит на понятном финском", "Он говорит на финском, который может быть понят"]
+            }
+        },
+        {
+            "original": "että",
+            "translations": {
+                "ru": ["что"]
+            }
+        },
+        {
+            "original": "Hän sanoi, että tulee huomenna aamulla",
+            "translations": {
+                "ru": ["Он сказал, что придет завтра утром"]
+            }
+        },
+        {
+            "original": "he",
+            "translations": {
+                "ru": ["они"]
+            }
+        },
+        {
+            "original": "ne",
+            "translations": {
+                "ru": ["они"]
+            }
+        },
+        {
+            "original": "jalkeen",
+            "description": "jalkeen + genetiivi",
+            "translations": {
+                "ru": ["после"]
+            }
+        },
+        {
+            "original": "melko",
+            "translations": {
+                "ru": ["довольно"]
+            }
+        },
+        {
+            "original": "melkeen",
+            "translations": {
+                "ru": ["почти"]
+            }
+        },
+        {
+            "original": "eileen",
+            "translations": {
+                "ru": ["вчера"]
+            }
+        },
+        {
+            "original": "harjoittelu",
+            "translations": {
+                "ru": ["тренировка", "упражнение"]
+            }
+        },
+        {
+            "original": "vähäisen harjoittelun jälkeen",
+            "translations": {
+                "ru": ["после небольшой тренировки", "после небольшого упражнения"]
+            }
+        },
+        {
+            "original": "kun",
+            "translations": {
+                "ru": ["когда"]
+            }
+        },
+        {
+            "original": "muut",
+            "translations": {
+                "ru": ["другие"]
+            }
+        },
+        {
+            "original": "perinteisesti",
+            "translations": {
+                "ru": ["традиционно"]
+            }
+        },
+        {
+            "original": "perinne",
+            "translations": {
+                "ru": ["традиция"]
+            }
+        },
+        {
+            "original": "perinteinen",
+            "translations": {
+                "ru": ["традиционный"]
+            }
+        },
+        {
+            "original": "tunnustettu",
+            "translations": {
+                "ru": ["признанный"]
+            }
+        },
+        {
+            "original": "ryhmitellä",
+            "translations": {
+                "ru": ["группировать", "кластеризовать"]
+            }
+        },
+        {
+            "original": "ryhmä",
+            "translations": {
+                "ru": ["группа"]
+            }
+        },
+        {
+            "original": "ryhmitellään",
+            "translations": {
+                "ru": ["группируются"]
+            }
+        },
+        {
+            "original": "toisaalta",
+            "translations": {
+                "ru": ["с другой стороны"]
+            }
+        },
+        {
+            "original": "toisaalta...toisaalta",
+            "translations": {
+                "ru": ["с одной стороны...с другой стороны"]
+            }
+        },
+        {
+            "original": "sen mukaan",
+            "translations": {
+                "ru": ["согласно тому"]
+            }
+        },
+        {
+            "original": "suhde",
+            "translations": {
+                "ru": ["отношение"]
+            }
+        },
+        {
+            "original": "toisiinsa",
+            "translations": {
+                "ru": ["друг к другу"]
+            }
+        },
+        {
+            "original": "suhde toisiinsa",
+            "translations": {
+                "ru": ["отношение друг к другу"]
+            }
+        },
+        {
+            "original": "asetelma",
+            "translations": {
+                "ru": ["схема"]
+            }
+        },
+        {
+            "original": "etäisyys",
+            "translations": {
+                "ru": ["расстояние", "удаленность"]
+            }
+        },
+        {
+            "original": "kasvaa",
+            "translations": {
+                "ru": ["расти"]
+            }
+        },
+        {
+            "original": "oikealle",
+            "description": "oikea + lle (allatiivi)",
+            "translations": {
+                "ru": ["направо"]
+            }
+        },
+        {
+            "original": "inkeroinen",
+            "translations": {
+                "ru": ["ингерманландский", "ингерманландский язык", "ижорский язык"]
+            }
+        }
+    ],
+    "theory": [
+        "Elatiivi: -sta ja -stä (elatiivi) endings in Finnish indicate 'from' or 'of' something, often used to express origin or separation. The choice between -sta and -stä depends on vowel harmony rules in Finnish.",
+        "Genitiivi: -n (genetiivi) ending in Finnish indicates possession or relationship, similar to the English possessive 's or the preposition 'of'. It is used to show that something belongs to someone or something else.",
+        "Adesiivi: -lla ja -llä (adesiivi) endings in Finnish indicate 'on' or 'at' something, often used to express location or position. The choice between -lla and -llä depends on vowel harmony rules in Finnish.",
+        "Ablatiivi: -lta ja -ltä (ablatiivi) endings in Finnish indicate 'from' or 'off' something, often used to express movement away from a surface or location. The choice between -lta and -ltä depends on vowel harmony rules in Finnish.",
+        "Allatiivi: -lle (allatiivi) ending in Finnish indicates 'to' or 'onto' something, often used to express movement towards a surface or location.",
+        "Partitiivi: -a ja -ä (partitiivi) endings in Finnish indicate a part of something or an indefinite quantity, often used to express partial objects or uncountable nouns. The choice between -a and -ä depends on vowel harmony rules in Finnish.",
+        "Passive voice in Finnish is formed by adding specific endings to the verb stem, which vary depending on the tense and mood. The passive voice is used when the subject of the sentence is not specified or when the action is more important than who performs it. Common passive endings include -taan/-tään for present tense and -ttiin for past tense.",
+        "Participles in Finnish are verb forms that can function as adjectives or nouns. They are used to describe actions or states related to the subject of the sentence. Common participle forms include the present participle (-va/-vä), past participle (-nut/-nyt), and agent participle (-ma/-mä). Participles agree in case, number, and definiteness with the nouns they modify.",
+        "Plural participles.",
+        "Mentioned cases - plural forms: Elatiivi -ista/-istä, Genitiivi -en, Adesiivi -illa/-illä, Ablatiivi -ilta/-iltä, Allatiivi -ille, Partitiivi -ja/-jä.",
+        "Suomalais-ugrilaiset kielet (Finnish-Ugric languages) are a subgroup of the Uralic language family, which includes Finnish, Estonian, Hungarian, and several other languages spoken in Northern Eurasia. These languages share common linguistic features and have a historical connection."
+    ],
+    "texts": [
+        "Suomen kieli kuuluu suomalais-ugrilaiseen kieliperheeseen, ei indo-eurooppalaisen, mihin esim. englanti, ranska, saksa ja venäjä kuuluvat. Suomalais-ugrilaisista kielistä vain kolmea puhutaan Neuvostoliiton rajojen ulkopuolella, nimittäin suomea, unkaria ja saamen (lapin) murteita Pohjolassa. Viimeksi mainitut ovat osittain niin erilaisia että niitä voitaisiin pitää eri kielinäkin.",
+        "Suomen lähimmät sukukielet ovat viro, karjala, vepsä, lyydi, vatja ja liivi, joita kaikkia puhutaan Suomenlahden etelä- ja itäpuolella. Näistä itämerensuomalaisista kielistä suomi ja viro ovat puhujamääriltään suurimmat. Suomi ja viro ovat sekä kielioppirakenteensa että sanavarastonsa puolesta niin samanlaisia, niin läheisiä sukukieliä, että ne ovat keskinäisesti ymmärrettäviä melko vähäisen harjaantumisen jälkeen.",
+        "Kun muut suomalais-ugrilaiset kielet ryhmitellään silmällä pitäen toisaalta niiden keskinäisiä suhteita, toisaalta niiden suhdetta suomeen, saadaan seuraava asetelma."
+    ]
+}

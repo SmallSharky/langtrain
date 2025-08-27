@@ -1,0 +1,18 @@
+{
+    "language": "en",
+    "words": [
+        "test",
+        {
+            "original": "suspicious",
+            "description": "Suspicious means having or showing a cautious or questioning attitude about something or someone, often because it seems doubtful or potentially harmful. It implies a feeling of unease or distrust.",
+            "kind": "adjective",
+            "example": "The detective found the salesman’s nervous behavior and evasive answers **suspicious**, leading him to investigate further.",
+            "translations": {
+                "es": ["sospechoso"],
+                "fr": ["suspect"],
+                "de": ["verdächtig"],
+                "ru": ["подозрительный"]
+            }
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+
+        {
+            "name": "Langtrain",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/langtrain.py",
+            "args": ["--lang", "ru", "--mode", "words", "--open", "lesson_example_fi.json"],
+            "console": "integratedTerminal",
+        }
+    ]
+}
